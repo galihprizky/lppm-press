@@ -2,6 +2,8 @@
 
 # dependencies
 /node_modules
+/.venv/
+/.venv-1/
 /.pnp
 .pnp.*
 .yarn/*
@@ -23,7 +25,15 @@
 # misc
 .DS_Store
 *.pem
+/.postman/
 /postman/
+/report_assets/
+/scripts/
+~$*
+
+# python
+__pycache__/
+*.py[cod]
 
 # debug
 npm-debug.log*

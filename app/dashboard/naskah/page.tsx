@@ -9,7 +9,7 @@ import { getActiveRole, getSessionValue } from "@/lib/storage";
 import { fetchEditorNaskahList } from "@/lib/editor";
 import { fetchReviewerNaskahList } from "@/lib/reviewer";
 
-const PAGE_SIZE = 5;
+const PAGE_SIZE = 8;
 
 type SortOrder = "asc" | "desc";
 
